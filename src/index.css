@@ -1,0 +1,215 @@
+:root {
+  --font-serif: 'Cinzel', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  
+  /* Terracotta & Earth Palette */
+  --color-terracotta: #c25e2e;
+  --color-terracotta-dark: #9e461f;
+  --color-terracotta-light: #f48b59;
+  --color-terracotta-soft: #fcf4ee;
+  
+  /* Cedar & Atlas Pine Green */
+  --color-cedar: #1b382b;
+  --color-cedar-light: #2b5643;
+  --color-cedar-soft: #f0f6f2;
+  
+  /* Warm Sand & Berber Cream */
+  --color-sand: #fbf8f3;
+  --color-sand-dark: #f0e6d6;
+  --color-cream: #fffdf9;
+  
+  /* Deep Mountain Stone & Night */
+  --color-dark: #121815;
+  --color-dark-surface: #1a221e;
+  --color-dark-border: #28342e;
+  --color-muted: #6b7770;
+  --color-border: #e6ded2;
+  
+  /* Accents */
+  --color-amber: #d97706;
+  --color-amber-light: #fef3c7;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1da851;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  color: var(--color-dark);
+  background-color: var(--color-sand);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-padding {
+  padding: 5.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--color-terracotta);
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(194, 94, 46, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-terracotta-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(194, 94, 46, 0.4);
+}
+
+.btn-whatsapp {
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(37, 211, 102, 0.28);
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--color-whatsapp-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.38);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: var(--color-dark);
+  border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-terracotta);
+  color: var(--color-terracotta);
+  background-color: var(--color-terracotta-soft);
+}
+
+.btn-ghost-dark {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-ghost-dark:hover {
+  background-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-terracotta {
+  background-color: var(--color-terracotta-soft);
+  color: var(--color-terracotta-dark);
+  border: 1px solid rgba(194, 94, 46, 0.25);
+}
+
+.badge-green {
+  background-color: var(--color-cedar-soft);
+  color: var(--color-cedar);
+  border: 1px solid rgba(27, 56, 43, 0.25);
+}
+
+.badge-amber {
+  background-color: var(--color-amber-light);
+  color: #92400e;
+}
+
+/* Moroccan geometric background accent */
+.bg-moroccan-pattern {
+  background-color: var(--color-sand);
+  background-image: radial-gradient(rgba(194, 94, 46, 0.08) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
+
+/* Glass card styling */
+.card-glass {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card-glass:hover {
+  box-shadow: 0 20px 40px -15px rgba(194, 94, 46, 0.12);
+  border-color: rgba(194, 94, 46, 0.3);
+}
+
+/* Floating pulse indicator */
+.pulse-dot {
+  width: 9px;
+  height: 9px;
+  background-color: var(--color-whatsapp);
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 8px rgba(37, 211, 102, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
